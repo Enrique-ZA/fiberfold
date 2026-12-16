@@ -95,5 +95,5 @@ python3 scripts/make_figures.py
 ## License & Citation
 
 - **Software, Scripts, and Lean 4 Proofs:** Released under the [MIT License](LICENSE).
-- **Preprint Manuscript (`Draft.md`, `Draft.pdf`):** Copyright (c) 2026 Enrique Nelson; archived for open scientific inspection alongside this repository.
+- **Preprint Manuscript & Figures (`Draft.md`, `Draft.pdf`, `MANUSCRIPT/FIGURES/`):** Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 - **Citation:** Use GitHub's **"Cite this repository"** button or [`CITATION.cff`](CITATION.cff).

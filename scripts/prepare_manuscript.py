@@ -377,9 +377,10 @@ t = t.replace(
 t = t.replace(
     "<PY-RPL:MANUSCRIPT-PREPARATION-BLOCK>",
     "\\begin{manuscriptinfo}\n"
-    "All rights reserved by the author for the manuscript text; the Godot 4.7.2 simulation sources (FiberFold) "
+    "The manuscript text and figures are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); "
+    "the Godot 4.7.2 simulation sources (FiberFold), companion tissue-scale CA models, "
     "and five-kernel Lean 4 formal verification suite (125 library theorems plus 19 Comparator theorems across 5 modules) "
-    "are archived for independent inspection alongside this preprint.\n"
+    "are released under the MIT License and archived for independent inspection alongside this preprint.\n"
     "\\end{manuscriptinfo}",
 )
 t = t.replace("\\begin{exauthor}\n<PY-RPL:EXTENDED-AUTHOR-INFO>\n\\end{exauthor}", "")
