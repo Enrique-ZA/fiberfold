@@ -2,7 +2,7 @@
 
 **Author:** Enrique Nelson (`enriquenelson@proton.me`)  
 **Preprint & Archive:** [`Draft.pdf`](Draft.pdf) | [`Draft.md`](Draft.md)  
-<!-- Paste Zenodo Concept DOI badge here after first release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25285067.svg)](https://doi.org/10.5281/zenodo.25285067)
 
 This repository packages the complete, self-contained artifacts for **FiberFold**: the preprint manuscript, publication figures, 3D pure-integer Godot 4.7.2 molecular-biophysics and whole-cell proteostasis simulator, pure-C sequence-to-contact trainer, RCSB PDB benchmark datasets, companion tissue-scale cellular automaton simulations (`FiberPlanaria` and `FiberAntler`), and the five-kernel machine-checked Lean 4 formalization.
 
