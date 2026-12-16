@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "FiberFold: Nested Cellular Automata in Cellular and Molecular Biology — 3D Pure-Integer Simulation and Five-Kernel Lean 4 Formalization"
+message: "If you use this software, simulation data, or Lean 4 formalization, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Enrique
+    family-names: Nelson
+    email: enriquenelson@proton.me
+    affiliation: Independent researcher
+abstract: >-
+  Executable 3D pure-integer molecular-biophysics simulator (Godot 4.7.2, 50,000-QNeuron
+  QuantumLattice, FiberBrain, ContactFiberBrain, and WholeCellCA), companion tissue-scale
+  cellular automaton models (FiberPlanaria and FiberAntler), RCSB PDB benchmark datasets,
+  publication manuscript (Draft.md / Draft.pdf), and a five-kernel machine-checked Lean 4
+  formal verification suite (125 library theorems plus 19 standalone Comparator theorems)
+  accompanying the Nested Biological Cellular Automaton Hypothesis.
+keywords:
+  - nested cellular automata
+  - protein folding
+  - FiberBrain
+  - pure-integer neural network
+  - whole-cell proteostasis
+  - GroEL/GroES
+  - Lean 4 formal verification
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/Enrique-ZA/fiberfold"

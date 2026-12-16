@@ -1,0 +1,68 @@
+{
+  "files": {
+    "Challenge.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold/FiberBrain.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold/FoldingKinematics.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold/NestedCA.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold/QuantumLattice.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "FiberFold/WholeCellProteostasis.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "Solution.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "Verify.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "rsset": 0,
+      "forbidden_hits": {},
+      "passed": true
+    }
+  },
+  "all_passed": true
+}

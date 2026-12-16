@@ -1,0 +1,17 @@
+name = "FiberFoldLean"
+version = "0.1.0"
+defaultTargets = ["FiberFold", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "a98628e16c11f5167f16124105ddce53efa9bfe5"
+
+[[lean_lib]]
+name = "FiberFold"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

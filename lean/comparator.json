@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FiberFoldChallenge.ff_lightCone",
+    "FiberFoldChallenge.ff_firewall_blocking",
+    "FiberFoldChallenge.ff_patch_transplant",
+    "FiberFoldChallenge.ff_percolation_cutoff",
+    "FiberFoldChallenge.ff_slice_counts_sum",
+    "FiberFoldChallenge.ff_slices_cover",
+    "FiberFoldChallenge.ff_intTanh64Fast_bounds",
+    "FiberFoldChallenge.ff_rule110Step32_eq",
+    "FiberFoldChallenge.ff_evalPureInt_deterministic",
+    "FiberFoldChallenge.ff_evalPureInt_out_q7_bounds",
+    "FiberFoldChallenge.ff_stepWaveWords_protected",
+    "FiberFoldChallenge.ff_isqrtInt_spec",
+    "FiberFoldChallenge.ff_fold_pairUpdate_sumRange",
+    "FiberFoldChallenge.ff_jensen_atp_penalty",
+    "FiberFoldChallenge.ff_proteostasis_subcritical",
+    "FiberFoldChallenge.ff_Rprot_strictAnti",
+    "FiberFoldChallenge.ff_viable_domain_downward",
+    "FiberFoldChallenge.ff_knowles_full_two_stable_fixed_points",
+    "FiberFoldChallenge.ff_knowles_path_dependent_hysteresis"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

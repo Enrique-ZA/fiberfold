@@ -1,0 +1,26 @@
+# Godot
+.godot/
+.mcp/
+*.import
+
+# Lean
+lean/.lake/
+*.olean
+*.ilean
+*.c.dep
+
+# LaTeX / Rxiv build outputs
+PDF/
+*.aux
+*.log
+*.out
+*.toc
+
+# Python & C build artifacts
+__pycache__/
+*.pyc
+tools/train_contact_brain
+train_contact_brain
+
+# OS
+.DS_Store
