@@ -1,6 +1,6 @@
 # FiberFold — Nested Cellular Automata in Cellular and Molecular Biology
 
-**Author:** Enrique Nelson (`enriquenelson@proton.me`)  
+**Author:** Enrique Nelson (`enriquenelson@proton.me`, ORCID: [`0009-0003-2916-2513`](https://orcid.org/0009-0003-2916-2513))  
 **Preprint & Archive:** [`Draft.pdf`](Draft.pdf) | [`Draft.md`](Draft.md)  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25285067.svg)](https://doi.org/10.5281/zenodo.25285067)
 
